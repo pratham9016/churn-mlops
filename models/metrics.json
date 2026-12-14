@@ -1,0 +1,44 @@
+{
+  "best_model": "logreg",
+  "cv_results": [
+    {
+      "model": "logreg",
+      "recall": 0.8013377926421403,
+      "precision": 0.5169334242384205,
+      "f1": 0.6282570726199064,
+      "roc_auc": 0.8459527189246974,
+      "average_precision": 0.6599847261254812
+    },
+    {
+      "model": "random_forest",
+      "recall": 0.7237458193979933,
+      "precision": 0.554505878428698,
+      "f1": 0.6277148088935329,
+      "roc_auc": 0.8448877671652042,
+      "average_precision": 0.6531977744414857
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "recall": 0.7311036789297659,
+      "precision": 0.5459705558451953,
+      "f1": 0.6250696219309131,
+      "roc_auc": 0.8372229960740256,
+      "average_precision": 0.6485375947407703
+    },
+    {
+      "model": "decision_tree",
+      "recall": 0.777257525083612,
+      "precision": 0.5096730829014469,
+      "f1": 0.6152066460620514,
+      "roc_auc": 0.8276426780226928,
+      "average_precision": 0.6139989833336056
+    }
+  ],
+  "test_metrics": {
+    "recall": 0.7834224598930482,
+    "precision": 0.504302925989673,
+    "f1": 0.6136125654450262,
+    "roc_auc": 0.8416388953473353,
+    "average_precision": 0.6326914342266071
+  }
+}

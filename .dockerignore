@@ -1,0 +1,11 @@
+.venv
+.git
+.github
+__pycache__
+.pytest_cache
+data
+logs
+tests
+notebooks
+monitoring
+*.md
