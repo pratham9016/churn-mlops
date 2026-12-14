@@ -1,5 +1,7 @@
 # Telecom Churn MLOps Service
 
+**Live demo:** https://pratham9016.github.io/churn-mlops/
+
 ![CI](https://github.com/pratham9016/churn-mlops/actions/workflows/ci.yml/badge.svg)
 
 A FastAPI service that predicts telecom customer churn, with tests, CI, Docker and monitoring.
