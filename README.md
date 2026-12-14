@@ -28,6 +28,12 @@ than an unneeded retention offer. The decision threshold is configurable (`CHURN
 `POST /predict`, `POST /feedback`, `GET /health`. Inputs are validated with Pydantic, and invalid
 requests return HTTP 422.
 
+## Screenshots
+![Prediction](docs/predict.png)
+![Input validation](docs/validation_error.png)
+![Monitoring dashboard](docs/dashboard.png)
+![Drift and cost](docs/dashboard_drift.png)
+
 ## Run it
 ```bash
 pip install -r requirements-dev.txt && pip install -e .
